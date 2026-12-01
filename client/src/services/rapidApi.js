@@ -1,7 +1,7 @@
 import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react';
 
 const rapidApiHeaders = {
-      'X-RapidAPI-Key': 'abbff403f6msh5e1367cddd96b1cp103d18jsn9f50505b47d3',
+      'X-RapidAPI-Key': process.env.REACT_APP_RAPIDAPI_KEY,
       'X-RapidAPI-Host': 'coinranking1.p.rapidapi.com'
 };
 
@@ -49,7 +49,7 @@ export const {
 //       offset: '0'
 //     },
 //     headers: {
-//       'X-RapidAPI-Key': 'abbff403f6msh5e1367cddd96b1cp103d18jsn9f50505b47d3',
+//       'X-RapidAPI-Key': process.env.REACT_APP_RAPIDAPI_KEY,
 //       'X-RapidAPI-Host': 'coinranking1.p.rapidapi.com'
 //     }
 //   };

@@ -6,7 +6,7 @@ const baseUrl = 'https://bb-finance.p.rapidapi.com'
 //     reducerPath: 'rapidApiStocks',
 //     baseQuery: fetchBaseQuery({ baseUrl,
 //     prepareHeaders: (headers) =>{
-//         headers.set('X-RapidAPI-Key', 'abbff403f6msh5e1367cddd96b1cp103d18jsn9f50505b47d3')
+//         headers.set('X-RapidAPI-Key', process.env.REACT_APP_RAPIDAPI_KEY)
 //         headers.set('X-RapidAPI-Host', 'bb-finance.p.rapidapi.com')
 //         return headers
 //     }}),
@@ -17,7 +17,7 @@ const baseUrl = 'https://bb-finance.p.rapidapi.com'
 //     }),
 // });
 const rapidApiStocksHeaders = {
-    'X-RapidAPI-Key': 'abbff403f6msh5e1367cddd96b1cp103d18jsn9f50505b47d3',
+    'X-RapidAPI-Key': process.env.REACT_APP_RAPIDAPI_KEY,
     'X-RapidAPI-Host': 'apidojo-yahoo-finance-v1.p.rapidapi.com'
   }
 

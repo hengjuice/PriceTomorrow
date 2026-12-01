@@ -1,5 +1,7 @@
+import os
 import yfinance as yf
 from binance.client import Client
+from dotenv import load_dotenv
 from typing import Optional, Union
 import uvicorn
 
@@ -15,8 +17,9 @@ from predictionModels.randomforest import predictRF
 from returnClasses import Crypto
 from returnClasses import Pairs
 
-api_key = "xUUAHD0zr0sZgbl6IVMkPNeiiDWUUZgg80tjT05iKXSWTtLkXjx5w7tpDsyjF281"
-api_secret = "rWULkBSHUf5FLHPaBvrBX7hiHjz4nlVWDuud14QJZ94Bccse0ZlQh0IL91ouqHnH"
+load_dotenv()  # reads server/.env if present
+api_key = os.getenv("BINANCE_API_KEY")
+api_secret = os.getenv("BINANCE_API_SECRET")
 # client=Client(api_key,api_secret)
 
 app = FastAPI()
